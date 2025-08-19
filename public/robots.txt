@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://periff-app.web.app/sitemap.xml
